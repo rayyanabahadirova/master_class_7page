@@ -1,0 +1,75 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: "Special Gothic", sans-serif;
+}
+.container{
+  max-width: 367px;
+  margin: 0 auto;
+
+}
+
+
+
+
+
+header{
+  width: 393px;
+  margin: 0 auto;
+  background-image: url('../img/therst_bg.png');
+}
+h1{
+  padding-top: 25px;
+  font-weight: 500;
+  font-size: 42.45px;
+  line-height: 100%;
+  text-align: center;
+  text-transform: uppercase;
+  color: rgba(58, 24, 84, 1);
+
+}
+.main_texts{
+  width: 335px;
+  height: 104px;
+  background-color: rgba(185, 127, 229, 1);
+  color: rgba(0, 0, 0, 1);
+  border-radius: 38px;
+  margin: 0 auto;
+}
+img{
+  margin-left: 25px;
+}
+.main_texts p{
+  margin-top: 25px;
+  padding-top: 15px;
+  line-height: 25px;
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+button{
+  width: 315px;
+  height: 61px;
+  font-size: 32px;
+  color: #FFFFFF;
+  border-radius: 16px;
+  border: none;
+  background-color: rgba(219, 83, 85, 1);
+  margin-left: 45px;
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+footer{
+  width: 393px;
+  height: 40px;
+  margin: 0 auto;
+  flex-wrap: nowrap;
+  padding: 0px 0px 2px 2px;
+  font-size: 12px;
+  background-color: rgba(185, 127, 229, 1);
+
+}
